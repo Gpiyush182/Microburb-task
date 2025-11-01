@@ -1,0 +1,7 @@
+address,orientation,azimuth_deg,method,confidence,expected_road_perp,azimuth_diff_deg,flag
+"15 Knuckey St, Darwin NT 0800",NE,45.7,façade_from_building,0.6,225.0772667369235,179.4,check
+"12 Mitchell St, Darwin NT 0800",SE,136.5,façade_from_building,0.6,45.62160858908453,90.9,check
+"1 Bennett St, Darwin NT 0800",SE,134.3,façade_from_building,0.6,45.474749203039835,88.8,check
+"2 Cavenagh St, Darwin NT 0800",SE,136.5,façade_from_building,0.6,223.89502825065367,87.4,check
+"3 Smith St, Darwin NT 0800",SE,136.5,façade_from_building,0.6,180.0,43.5,
+"7 Esplanade, Darwin NT 0800",SE,134.3,street_perp_fallback,0.6,134.3473041372171,0.0,

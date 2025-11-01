@@ -1,0 +1,8 @@
+Flask==3.0.3
+pandas>=2.2
+geopandas>=0.14
+shapely>=2.0
+pyproj>=3.6
+rtree>=1.1
+osmnx==2.0.6
+geopy>=2.4
